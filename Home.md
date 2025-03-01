@@ -18,7 +18,7 @@ The Better-Signals mod works by changing the visibility of different meshes - th
 In the image, you can see that the lamps are all individual objects.
 
 ## Getting started
-In the following section you'll get a rough overview over how to create a signal - If you're just interested in the parameters passed by Better-Signals have a look at [Reference]()
+In the following section you'll get a rough overview over how to create a signal - If you're just interested in the parameters passed by Better-Signals have a look at [Reference](https://github.com/nighty34/better-signals/wiki/Reference)
 
 ### Creating a Signal
 Signals are created using TPF2s [constructions](https://www.transportfever2.com/wiki/doku.php?id=modding:constructionbasics). So if you want to create a new signal, add a new file under `res/asset/misc/[signalsystem]/signalname.con`. The name of the `.con` file will be important when registering the signal with Better-Signals. 
@@ -95,7 +95,7 @@ end
 
 As you can see, all the important signal logic is handled within the `updateFn` function. The rest is pretty much identical to a normal TPF-2 construction.
 
-For an overview over all values passed through the params, take a look at [Reference]()
+For an overview over all values passed through the params, take a look at [Reference](https://github.com/nighty34/better-signals/wiki/Reference)
 
 ### Register Signal
 Signals that use the Better-Signals system have to be registered with the Base-Mod in order to function.
