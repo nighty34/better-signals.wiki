@@ -75,7 +75,7 @@ end
 `params` is a value unique to following_signals. It contains all non signal related parameters from the next signal.
 
 ```lua
-if params.following_signal and params.following_signal.paramsand params.following_signal.params.special == 1 then
+if params.following_signal and params.following_signal.params and params.following_signal.params.special == 1 then
      -- display special preSignal
 end
 ```
