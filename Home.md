@@ -21,7 +21,7 @@ In the image, you can see that the lamps are all individual objects.
 In the following section you'll get a rough overview over how to create a signal - If you're just interested in the parameters passed by Better-Signals have a look at [Reference](https://github.com/nighty34/better-signals/wiki/Reference)
 
 ### Creating a Signal
-Signals are created using TPF2s [constructions](https://www.transportfever2.com/wiki/doku.php?id=modding:constructionbasics). So if you want to create a new signal, add a new file under `res/asset/misc/[signalsystem]/signalname.con`. The name of the `.con` file will be important when registering the signal with Better-Signals. 
+Signals are created using TPF2s [constructions](https://www.transportfever2.com/wiki/doku.php?id=modding:constructionbasics). So if you want to create a new signal, add a new file under `res/construction/asset/misc/[signalsystem]/signalname.con`. The name of the `.con` file will be important when registering the signal with Better-Signals. 
 
 The construction is set up like every other construction in the game. The only thing different from normal constructions is, that once the signal is registered, it will receive extra information via the `params` parameter in the `updateFn` function. 
 
