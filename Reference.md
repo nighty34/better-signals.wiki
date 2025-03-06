@@ -37,7 +37,12 @@ end
 ```
 
 ## isStation [true/false]
-`isStation` returns if the signal is a stop. 
+`isStation` returns if the signal is a stop. (Only available in followingSignal)
+```lua
+if params.following_signal and params.following_signal.isStation then
+     -- this signal is the last signal before a station
+end
+```
 
 ## entity [0000-9999]
 `entity` returns the `id` of the entity the signal is linked to. 
