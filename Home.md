@@ -131,7 +131,16 @@ local betterSignals = pRequire('nightfury/signals/better_signals')
 end,
 ```
 
-Once this is in place, the signal should be registered and will receive additional information from the Base-Mod.
-If you want to see a finished `mod.lua` take a look here: [Better-Signals Typ-N: mod.lua](https://github.com/nighty34/typ-n-signals/blob/master/mod.lua)
+#### type
+`type` defines what values your signal receives and how it will interact with the other signals. 
+- main: The signal will receive its own local values and will be seen my other signals around.
+- pre: The signal will receive the data from the next `main` signal and will be ignored by all other signals
+- hybrid: The signal will act like a main signal, unless the requirements in `` `` are met. In that case, it will behave like a pre signal.
 
-You can check wether everything is working by selecting your signal from the asset menu and holding it close to an actual signal. If the white marking - for linking the signal - shows up, everything is working. 
+#### isAnimated
+`isAnimated` has to be set depending on whether your signal plays animations like blinking, or movement. If set to true, your signal will be updated each frame - otherwise, it will only receive updates when any of the parameter values change.
+
+Once this is in place, the signal should be registered and will receive additional information from the Base-Mod.
+If you want to see a finished `mod.lua` have a look here: [Better-Signals Typ-N: mod.lua](https://github.com/nighty34/typ-n-signals/blob/master/mod.lua)
+
+You can check whether everything is working by selecting your signal from the asset menu and holding it close to an actual signal. If the white marking - for linking the signal - shows up, everything is working. 
