@@ -62,7 +62,7 @@ end
 It's also important to note that speed=[number] will automatically change the speed value provided in `signal_speed`
 
 ```lua
-if params.paramOverride and params.paramOverride.track and params.paramOverride.track == 'a' then
+if params.paramsOverride and params.paramsOverride.track and params.paramsOverride.track == 'a' then
      -- display track A is used
 end
 ``` 
