@@ -31,7 +31,7 @@ end
 
 
 ```lua
-if params.previous_speed > params.signal_speed pathen
+if params.previous_speed > params.signal_speed then
     -- display slow_down
 end
 ```
