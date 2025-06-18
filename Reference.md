@@ -67,7 +67,7 @@ if params.paramsOverride and params.paramsOverride.track and params.paramsOverri
 end
 ``` 
 
-> **_NOTE:_** Be aware that all numeric values will get converted into numbers. So if you want to test for `params.paramsOverride.trackNr == 2` make sure to test for the 
+> **_NOTE:_** Be aware that all numeric values will get converted into numbers. So if you want to test for `params.paramsOverride.trackNr == 2` make sure to test for the value as a number instad of a string.
 
 ## following_signal
 `following_signal` returns a table with all the above parameters - but from the perspective of the next signal on the path. Therefore, it can be used to indicate more complex "signal-faces" that take the following signals into account. A following signal can, but doesn't have to, include another following signal. So it's advised to explicitly check for `params.following_signal` before accessing one of its values.
