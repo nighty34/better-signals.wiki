@@ -135,7 +135,7 @@ end,
 `type` defines what values your signal receives and how it will interact with the other signals. 
 - main: The signal will receive its own local values and will be seen my other signals around.
 - pre: The signal will receive the data from the next `main` signal and will be ignored by all other signals
-- hybrid: The signal will act like a main signal, unless the requirements in `` `` are met. In that case, it will behave like a pre signal.
+- hybrid: The signal will act like a main signal, unless the condition in `preSignalTriggerKey` = `preSignalTriggerValue`. In that case, it will behave like a pre signal.
 
 #### isAnimated
 `isAnimated` has to be set depending on whether your signal plays animations like blinking, or movement. If set to true, your signal will be updated each frame - otherwise, it will only receive updates when any of the parameter values change.
