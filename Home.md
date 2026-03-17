@@ -99,18 +99,13 @@ For an overview over all values passed through the params, take a look at [Refer
 
 ### Register Signal
 Signals that use the Better-Signals system have to be registered with the Base-Mod in order to function.
-To register a signal, the `betterSignals.addBlueprint()` function is used. In the following, it's explained how to do this in the `mod.lua`.
 
 At the Top of your mod.lua add this:
 
 ```lua
-local function pRequire(modulName)
-    local state, result_or_error = pcall(require, modulName)
-    if state then
-        return result_or_error
-    else
-        return nil, result_or_error
-    end
+local signals = pRequire('nightfury/signals/main')
+if not signals then
+	return
 end
 ```
 
@@ -118,16 +113,23 @@ This section will make sure that the game doesn't crash in case that the Base-Mo
 Now you can register a signal in the `runFn`-section:
 
 ```lua
-runFn = function(settings, modParams)
-local betterSignals = pRequire('nightfury/signals/better_signals')
-    if not betterSignals then
-        return
-    end
+local signals = pRequire('nightfury/signals/main')
 
-    betterSignals.addBlueprint('signalName', { -- signalName is the name of the .con file without .con
-        type = "main", -- "main", "pre", "hybrid"
-        isAnimated = false, -- true, false 
-    })
+if not signals then
+	return
+end
+
+signals.signals['HansVader_Typ-L_hauptsignal'] = {
+	type = "main",
+}            
+signals.signals['HansVader_Typ-L_vorsignal'] = {
+	type = "hybrid",
+	preSignalTriggerKey = "HV_typ_l_vorsignaltyp",
+	preSignalTriggerValue = 1,
+}
+signals.signals['HansVader_Typ-L_kombisignal'] = {
+	type = "main",
+}
 end,
 ```
 
@@ -137,10 +139,7 @@ end,
 - pre: The signal will receive the data from the next `main` signal and will be ignored by all other signals
 - hybrid: The signal will act like a main signal, unless the condition in `preSignalTriggerKey` = `preSignalTriggerValue`. In that case, it will behave like a pre signal.
 
-#### isAnimated
-`isAnimated` has to be set depending on whether your signal plays animations like blinking, or movement. If set to true, your signal will be updated each frame - otherwise, it will only receive updates when any of the parameter values change.
-
 Once this is in place, the signal should be registered and will receive additional information from the Base-Mod.
 If you want to see a finished `mod.lua` have a look here: [Better-Signals Typ-N: mod.lua](https://github.com/nighty34/typ-n-signals/blob/master/mod.lua)
 
-You can check whether everything is working by selecting your signal from the asset menu and holding it close to an actual signal. If the white marking - for linking the signal - shows up, everything is working. 
+You can check whether everything is working by selecting your signal from the asset menu and holding it close to an actual signal. If the white marking - for linking the signal - shows up, everything is working.
