@@ -47,15 +47,6 @@ end
 ## entity [0000-9999]
 `entity` returns the `id` of the entity the signal is linked to. 
 
-## animationTimer [0.00000-∞]
-`animationTimer` returns the seconds played in this session and can be used to play Animations. Be aware that signals only get updated up to 5 times a second - therefore smooth animations sadly aren't possible using this system.
-
-```lua
-if params.animationTimer and (tonumber(string.format("%.1f", params.animationTimer)) % .5 == 0) then
-    -- add blinking lamp (all .5 secs)
-end
-```
-
 ## params_override 
 `params_override` returns all values defined by waypoints on the path to the next signal. - Users can place waypoints between signals and change the name of the waypoints to pass additional values to the signals. This also works if the waypoints are placed on different branch lines. Therefore, this system can for example be used for switch indicators. All values that follow the pattern of `key=value` will be passed on to this parameter. Multiple values can be separated using a `,`. It is important to explicitly check if the key isn't `nil` - in order to prevent crashes.
 
