@@ -133,6 +133,64 @@ signals.signals['HansVader_Typ-L_kombisignal'] = {
 end,
 ```
 
+Here is an example of a complete `mod.lua`:
+
+```lua
+
+
+local function pRequire(modulName)
+    local state, result_or_error = pcall(require, modulName)
+    if state then
+        return result_or_error
+    else
+        return nil, result_or_error
+    end
+end
+
+function data()
+    return {
+        info = {
+            name = _("Belgian Signals - Better Signals"),
+            description = _("This mod converts the Belgian signals to use the better signals system."),
+            minorVersion = 0,
+            severityAdd = "NONE",
+            severityRemove = "WARNING",
+            authors = {
+                {
+                        name = "Tirithon",
+                        role = "CREATOR",
+                },
+                {
+                        name = "Bottle",
+                        role = "CREATOR",
+                },
+            },
+                tags = { "europe", "signal" ,  "belgium", "better_signals"},
+            params = {},
+            dependencies = { "nightfury34_better_signals_1" },
+            -- ADD IN THE OTHER MODS
+            requiredMods = {
+                {
+                    modId = "nightfury34_better_signals_1",
+                },
+            },
+        },
+        runFn = function(settings, modParams)
+            local signals = pRequire('nightfury/signals/main')
+
+            if not signals then
+                return
+            end
+            
+            signals.signals['belgian_bottle'] = {
+                type = "main",
+                isAnimated = false,
+            }
+        end
+    }
+end
+```
+
 #### type
 `type` defines what values your signal receives and how it will interact with the other signals. 
 - main: The signal will receive its own local values and will be seen my other signals around.
