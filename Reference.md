@@ -64,8 +64,8 @@ if params.following_signal and params.following_signal.signal_state and params.f
 end
 ```
 
-### following_signal following_signal
-To access the signal 2 away use
+### The following_signal of following_signal
+To access a signal 2 away from the current signal use
 ```lua
 if params.following_signal.following_signal then
   ...
