@@ -80,11 +80,11 @@ if params.following_signal and params.following_signal.is_station then
 end
 ```
 
-### params
-`params` is a value unique to following_signals. It contains all non signal related parameters in a list. So for example x_offest, y_offset, given the construction has these. Therefore the values passed here are unique to the signaling_pack used by the players. So it's advised to use this value accordingly. 
+### construction_params
+`construction_params` is a value unique to following_signals. It contains all non signal related parameters in a list. So for example x_offest, y_offset, given the construction has these. Therefore the values passed here are unique to the signaling_pack used by the players. So it's advised to use this value accordingly. 
 
 ```lua
-if params.following_signal and params.following_signal.params and params.following_signal.params.special == 1 then
+if params.following_signal and params.following_signal.construction_paramsand params.following_signal.construction_params.special == 1 then
      -- display special preSignal
 end
 ```
