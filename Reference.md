@@ -64,6 +64,12 @@ if params.following_signal and params.following_signal.signal_state and params.f
 end
 ```
 
+### following_signal following_signal
+To access the signal 2 away use
+```lua
+params.following_signal.following_signal
+```
+
 ### isStation [true/false]
 `isStation` returns if the signal is a stop. (Only available in followingSignal)
 ```lua
