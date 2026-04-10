@@ -72,7 +72,7 @@ if params.following_signal.following_signal then
 end
 ```
 
-### isStation [true/false]
+### is_station [true/false]
 `isStation` returns if the signal is a stop. (Only available in followingSignal)
 ```lua
 if params.following_signal and params.following_signal.isStation then
