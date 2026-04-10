@@ -67,7 +67,9 @@ end
 ### following_signal following_signal
 To access the signal 2 away use
 ```lua
-params.following_signal.following_signal
+if params.following_signal.following_signal then
+  ...
+end
 ```
 
 ### isStation [true/false]
