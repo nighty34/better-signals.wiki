@@ -84,7 +84,7 @@ end
 `construction_params` is a value unique to following_signals. It contains all non signal related parameters in a list. So for example x_offest, y_offset, given the construction has these. Therefore the values passed here are unique to the signaling_pack used by the players. So it's advised to use this value accordingly. 
 
 ```lua
-if params.following_signal and params.following_signal.construction_params and params.following_signal.construction_params.special == 1 then
-     -- display special preSignal
+if params.following_signal and params.following_signal.construction_params and params.following_signal.construction_params.signal_pack_shunting_signal == 1 then
+     -- display signal to indicate following signal is shunting
 end
 ```
