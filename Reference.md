@@ -55,7 +55,7 @@ end
 
 > **_NOTE:_** Boolean values are also treated as number values. For example: `minor=true` on a waypoint can be detected like this: `params.paramsOverride.minor == 1` meaning `minor` is true.
 
-## following_signal
+## following_signal [table]
 `following_signal` returns a table with all the above parameters - but from the perspective of the next signal on the path. Therefore, it can be used to indicate more complex "signal-faces" that take the following signals into account. A following signal can, but doesn't have to, include another following signal. So it's advised to explicitly check for `params.following_signal` before accessing one of its values.
 
 ```lua 
