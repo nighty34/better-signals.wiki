@@ -81,7 +81,7 @@ end
 ```
 
 ### construction_params [Array] (Version 1.2)
-`construction_params` is a value unique to following_signals. It contains all non signal related parameters in a list. So for example x_offest, y_offset, given the construction has these. Therefore the values passed here are unique to the signaling_pack used by the players. So it's advised to use this value accordingly. 
+`construction_params` is a value unique to following_signals. It contains all non signal related parameters in a list. So for example `x_offset`, `y_offset`, given the construction has these. Therefore the values passed here are unique to the signaling_pack used by the players. So it's advised to use this value accordingly. 
 
 A signal may have 0, 1 or several constructions attached to it.
 
