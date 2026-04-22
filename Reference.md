@@ -87,8 +87,8 @@ A signal may have 0, 1 or several constructions attached to it.
 
 ```lua
 if params.following_signal and params.following_signal.construction_params and #params.following_signal.construction_params > 0 then
-   local firstConstructionOnSignal = params.following_signal.construction_params[1]
-   if firstConstructionOnSignal.my_custom_signal_is_shunting = true then
+   local first_construction_on_signal = params.following_signal.construction_params[1]
+   if first_construction_on_signal.my_custom_signal_is_shunting = true then
      -- display signal to indicate following signal is shunting
    end
 end
