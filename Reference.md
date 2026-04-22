@@ -51,7 +51,7 @@ if params.paramsOverride and params.paramsOverride.track and params.paramsOverri
 end
 ``` 
 
-> **_NOTE:_** Be aware that all numeric values will get converted into numbers. So if you want to test for `params.paramsOverride.trackNr == 2` make sure to test for the value as a number instad of a string.
+> **_NOTE:_** Be aware that all numeric values will get converted into numbers. So if you want to test for `params.paramsOverride.trackNr == 2` make sure to test for the value as a number instead of a string.
 
 > **_NOTE:_** Boolean values are also treated as number values. For example: `minor=true` on a waypoint can be detected like this: `params.paramsOverride.minor == 1` meaning `minor` is true.
 
