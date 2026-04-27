@@ -86,10 +86,14 @@ end
 A signal may have: 0 (none placed on the signal yet by the player), 1 (normal case) or several signal constructions (some submods support this) attached to it.
 
 ```lua
-if params.following_signal and params.following_signal.construction_params and #params.following_signal.construction_params > 0 then
-   local first_construction_on_signal = params.following_signal.construction_params[1]
-   if first_construction_on_signal.my_custom_signal_is_shunting = true then
-     -- display signal to indicate following signal is shunting
-   end
+local has_signal_prop = false
+local fs = params.following_signal
+if fs and fs.construction_params then
+    for _, cp in ipairs(fs.construction_params) do
+        if cp and cp.signal_pack_custom_cons_param and cp.signal_pack_custom_cons_param == 1 then
+            has_signal_prop = true 
+            break
+        end
+    end
 end
 ```
