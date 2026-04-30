@@ -150,25 +150,20 @@ end
 function data()
     return {
         info = {
-            name = _("Belgian Signals - Better Signals"),
-            description = _("This mod converts the Belgian signals to use the better signals system."),
+            name = _("YOUR Signals - Better Signals"),
+            description = _("Your description"),
             minorVersion = 0,
             severityAdd = "NONE",
             severityRemove = "WARNING",
             authors = {
                 {
-                        name = "Tirithon",
-                        role = "CREATOR",
-                },
-                {
-                        name = "Bottle",
+                        name = "YOURNAME",
                         role = "CREATOR",
                 },
             },
-                tags = { "europe", "signal" ,  "belgium", "better_signals"},
+                tags = { "europe", "signal" , "better_signals"},
             params = {},
             dependencies = { "nightfury34_better_signals_1" },
-            -- ADD IN THE OTHER MODS
             requiredMods = {
                 {
                     modId = "nightfury34_better_signals_1",
@@ -181,8 +176,8 @@ function data()
             if not signals then
                 return
             end
-            
-            signals.signals['belgian_bottle'] = {
+            -- 'my_signal_construction' must be the filename of construction in construction/asset folder (without the .con file extension)
+            signals.signals['my_signal_construction'] = {
                 type = "main",
                 isAnimated = false,
             }
